@@ -44,7 +44,9 @@ input {
 }
 
 /**********头部**********/
-#active {
+#active,
+.nav-bar [aria-current="page"],
+#nav-m-list [aria-current="page"] {
     color: #007aff;
     /*border-bottom: 2px solid #3aa4ff;*/
 }
@@ -125,6 +127,7 @@ input {
     transition: all 0.3s;
 }
 
+.nb-a:hover,
 .nb-a-hover {
     color: #007aff;
     font-size: large;
@@ -212,7 +215,7 @@ input {
     transition: all 0.3s ease-in-out;
 }
 
-.search-on {
+.search-s:focus-within {
     border: #007aff solid 1px;
     background-color: #ffffff;
     -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
@@ -230,20 +233,38 @@ input {
     width: 150px;
 }
 
-.search-s a {
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-}
-
 .search-icon {
     width: 30px;
     height: 30px;
-    display: inline-block;
-    background-image: url("../img/search.png");
+    cursor: pointer;
+    position: relative;
+    color: #888;
+    background: transparent;
 }
 
-.icon-on {
-    background-image: url("../img/search-on.png");
+.search-s:focus-within .search-icon {
+    color: #007aff;
+}
+
+.search-icon::before,
+.search-icon::after {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 6px;
+    width: 10px;
+    height: 10px;
+    border: 1.6px solid;
+    border-radius: 50%;
+}
+
+.search-icon::after {
+    top: 19px;
+    left: 16px;
+    width: 7px;
+    height: 0;
+    border: 1px solid;
+    transform: rotate(45deg);
 }
 
 .a-login {
@@ -403,13 +424,14 @@ pre {
 }
 
 /*响应式尺寸*/
-@media (max-width: 1200px) {
+@media (max-width: 900px) {
     .nav-bar-holder {
         display: none;
     }
 
     .mobile-nav {
         display: block;
+        top: 0;
         height: 50px;
         width: 100%;
         background-color: #ffffff;
@@ -427,21 +449,30 @@ pre {
         width: 30px;
         float: right;
         margin: 10px 2%;
-        background-size: 100% 100%;
-        background-repeat: no-repeat;
+        background: transparent url('/images/cate.svg') center / 24px no-repeat;
+        cursor: pointer;
     }
 
     #nav-m-list {
         width: 250px;
         height: 100%;
         position: fixed;
-        /*top: 50px;*/
-        right: -250px;
+        top: 0;
+        right: 0;
+        overflow-y: auto;
+        visibility: hidden;
+        transform: translateX(100%);
+        transition: transform .25s, visibility .25s;
         z-index: 999;
         background-color: #fdfefe;
         box-shadow: 0 0 10px rgba(184, 197, 214, .5);
         -moz-box-shadow: 0 0 10px rgba(184, 197, 214, .5);
         display: block;
+    }
+
+    #nav-m-list.is-open {
+        visibility: visible;
+        transform: translateX(0);
     }
 
     #nav-m-list #cancel-li {
@@ -453,9 +484,10 @@ pre {
         height: 30px;
         width: 30px;
         margin: 5px;
-        background-image: url("../img/cancel.svg");
-        background-size: 100% 100%;
-        background-repeat: no-repeat;
+        color: #666;
+        font: 28px/30px sans-serif;
+        background: transparent;
+        cursor: pointer;
     }
 
     #nav-m-list #m-img-li {

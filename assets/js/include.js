@@ -95,7 +95,10 @@
                     return response.text();
                 })
                 .then(function (html) {
-                    return insertHTMLWithScripts(el, html);
+                    var loaded = insertHTMLWithScripts(el, html);
+                    // 导航不依赖页脚脚本或第三方计数器。
+                    if (url === '/includes/nav.html') initNav();
+                    return loaded;
                 })
                 .catch(function (err) {
                     console.error(err);
@@ -107,29 +110,54 @@
     }
 
     /**
-     * 设置导航栏高亮（根据当前 URL 自动推断）
+     * 学术首页与博客共用导航结构，按页面语言显示标签。
      */
-    function setActiveNav() {
+    function initNav() {
         var path = window.location.pathname;
-        var activeKey = null;
+        if (path === '/index.html') path = '/';
+        if (path.startsWith('/Category/')) path = '/pages/category.html';
+        var english = document.documentElement.lang === 'en';
+        var labels = { home: 'Home', blog: 'Blog', timeline: 'Timeline', category: 'Categories', friends: 'Links' };
+        document.querySelectorAll('[data-nav]').forEach(function (link) {
+            if (english) link.textContent = labels[link.dataset.nav];
+            if (link.pathname === path) link.setAttribute('aria-current', 'page');
+        });
 
-        if (path.indexOf('/pages/home.html') !== -1 || path === '/') activeKey = 'home';
-        else if (path.indexOf('/pages/timeline.html') !== -1) activeKey = 'timeline';
-        else if (path.indexOf('/pages/category.html') !== -1 || path.indexOf('/Category/') !== -1) activeKey = 'category';
-        else if (path.indexOf('/pages/friends.html') !== -1) activeKey = 'friends';
-
-        if (activeKey) {
-            var navLinks = document.querySelectorAll('[data-nav="' + activeKey + '"]');
-            navLinks.forEach(function (link) {
-                link.id = 'active';
+        var menu = document.getElementById('nav-m-list');
+        var toggle = document.getElementById('mobile_cate');
+        var close = document.getElementById('cancel');
+        if (english) {
+            toggle.setAttribute('aria-label', 'Open menu');
+            close.setAttribute('aria-label', 'Close menu');
+            document.querySelectorAll('.search-s input, .search-s button').forEach(function (el) {
+                el.setAttribute('aria-label', 'Search blog');
+                if (el.tagName === 'INPUT') el.placeholder = 'Search blog';
             });
         }
+
+        function showMenu(open) {
+            menu.classList.toggle('is-open', open);
+            toggle.setAttribute('aria-expanded', String(open));
+            if (open) close.focus();
+            else if (menu.contains(document.activeElement)) toggle.focus();
+        }
+        toggle.addEventListener('click', function () {
+            showMenu(!menu.classList.contains('is-open'));
+        });
+        close.addEventListener('click', function () { showMenu(false); });
+        document.addEventListener('click', function (event) {
+            if (menu.classList.contains('is-open') && !menu.contains(event.target) && !toggle.contains(event.target)) {
+                showMenu(false);
+            }
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') showMenu(false);
+        });
     }
 
     // 执行
     function init() {
         loadIncludes().then(function () {
-            setActiveNav();
             // 通知页面内联脚本：所有 include 已加载完毕，jQuery 等库已可用
             document.dispatchEvent(new Event('includesReady'));
         });

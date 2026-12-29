@@ -2,19 +2,20 @@
 <nav class="nav-bar-holder">
     <div class="nav-bar" id="nav-bar">
         <div class="logo-box">
-            <a href="/pages/home.html" class="blog-title ta-c"><img style="vertical-align: top;" alt="logo"
+            <a href="/" class="blog-title ta-c"><img style="vertical-align: top;" alt="MX"
                     src="/images/blog-logo.png" /></a>
         </div>
-        <div class="nb-a-holder" id="home"><a class="nb-a ta-c" data-nav="home" href="/pages/home.html">首页</a></div>
+        <div class="nb-a-holder" id="home"><a class="nb-a ta-c" data-nav="home" href="/">首页</a></div>
+        <div class="nb-a-holder"><a class="nb-a ta-c" data-nav="blog" href="/pages/home.html">博客</a></div>
         <div class="nb-a-holder"><a class="nb-a ta-c" data-nav="timeline" href="/pages/timeline.html">时间轴</a></div>
         <div class="nb-a-holder"><a class="nb-a ta-c" data-nav="category" href="/pages/category.html">分类</a></div>
         <div class="nb-a-holder"><a class="nb-a ta-c" data-nav="friends" href="/pages/friends.html">友情链接</a></div>
         <!--搜索框-->
         <div id="search-nb">
-            <span class="search-s fl">
-                <label for="search-input"></label><input class="fl" type="text" id="search-input" placeholder="搜索">
-                <a class="search-icon fl" onclick="search_by_key()" href="javascript:void(0);"></a>
-            </span>
+            <form class="search-s fl" role="search" action="/pages/search.html">
+                <input class="fl" type="text" id="search-input" name="q" placeholder="搜索" aria-label="搜索博客" required>
+                <button class="search-icon fl" type="submit" aria-label="搜索"></button>
+            </form>
         </div>
     </div>
 </nav>
@@ -22,23 +23,24 @@
 <!--mobile导航栏-->
 <nav class="mobile-nav">
     <div class="logo-box">
-        <a href="/pages/home.html" class="blog-title ta-c">
-            <img style="vertical-align: top;" alt="logo" src="/images/blog-logo.png" /></a>
+        <a href="/" class="blog-title ta-c">
+            <img style="vertical-align: top;" alt="MX" src="/images/blog-logo.png" /></a>
     </div>
-    <a id="mobile_cate" style="background-image: url('/images/cate.svg')" href="javascript:void(0);"></a>
+    <button id="mobile_cate" type="button" aria-controls="nav-m-list" aria-expanded="false" aria-label="打开菜单"></button>
 </nav>
 <ul id="nav-m-list">
-    <li id="cancel-li"><a class="fr" id="cancel" href="javascript:void(0);"></a></li>
+    <li id="cancel-li"><button class="fr" type="button" id="cancel" aria-label="关闭菜单">&times;</button></li>
     <li id="m-img-li">
         <img id="m-img" alt="MX" src="/images/me.jpg">
     </li>
     <li>
-        <span class="search-s fl">
-            <label for="search-input-m"></label><input class="fl" type="text" id="search-input-m" placeholder="关键词">
-            <a class="search-icon fl" onclick="m_search()" href="javascript:void(0);"></a>
-        </span>
+        <form class="search-s fl" role="search" action="/pages/search.html">
+            <input class="fl" type="text" id="search-input-m" name="q" placeholder="关键词" aria-label="搜索博客" required>
+            <button class="search-icon fl" type="submit" aria-label="搜索"></button>
+        </form>
     </li>
-    <li><a class="w-h-100 fl" data-nav="home" href="/pages/home.html">首页</a></li>
+    <li><a class="w-h-100 fl" data-nav="home" href="/">首页</a></li>
+    <li><a class="w-h-100 fl" data-nav="blog" href="/pages/home.html">博客</a></li>
     <li><a class="w-h-100 fl" data-nav="timeline" href="/pages/timeline.html">时间轴</a></li>
     <li><a class="w-h-100 fl" data-nav="category" href="/pages/category.html">分类</a></li>
     <li><a class="w-h-100 fl" data-nav="friends" href="/pages/friends.html">友情链接</a></li>

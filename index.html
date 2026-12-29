@@ -1,15 +1,181 @@
 <!DOCTYPE html>
-<html lang="zh-cmn-Hans">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=/pages/home.html">
-    <title>MX's Blog</title>
-    <link rel="shortcut icon" href="/images/blog-logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Junhao Wang | Shanghai Jiao Tong University</title>
+    <meta name="author" content="Junhao Wang">
+    <meta name="description" content="Junhao Wang is an M.S. student at Shanghai Jiao Tong University studying medical robotics, surgical navigation, and general-purpose embodied AI.">
+    <link rel="canonical" href="https://mingx1ao.github.io/">
+    <link rel="icon" href="/images/blog-logo.png">
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/academic.css">
+    <script defer src="/assets/js/include.js"></script>
 </head>
 
 <body>
-    <p>正在跳转… <a href="/pages/home.html">点击这里</a></p>
+    <div data-include="/includes/nav.html">
+        <nav class="fallback-nav"><a href="/">Home</a> <a href="/pages/home.html">Blog</a></nav>
+    </div>
+
+    <main class="academic">
+        <header class="profile panel">
+            <img class="portrait" src="/images/me.jpg" width="192" height="192" alt="Junhao Wang" fetchpriority="high">
+            <h1>Junhao Wang</h1>
+            <div class="bio">
+                <p>I'm pursuing an M.S. in Biomedical Engineering at
+                    <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> (SJTU), advised by
+                    <a href="https://bme.sjtu.edu.cn/Web/FacultyDetail/966">Prof.&nbsp;Hongen&nbsp;Liao</a> and
+                    <a href="https://bme.sjtu.edu.cn/Web/FacultyDetail/960">Prof.&nbsp;Tianqi&nbsp;Huang</a>.
+                    I earned my B.Eng. in Biomedical Engineering at SJTU in 2026, with a minor in Computer Science.</p>
+                <p>My research interests include medical robotics, surgical navigation, and general-purpose embodied AI.
+                    I'm currently developing a fully autonomous bronchoscopy robot.</p>
+            </div>
+            <address class="contact">
+                <a href="mailto:3in9x1a0@gmail.com">
+                    <img src="/images/gmail.svg" width="18" height="18" alt="">3in9x1a0@gmail.com
+                </a>
+                <a href="mailto:mingx1ao@icloud.com">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="#289afa">
+                        <path d="M6 19a5.5 5.5 0 0 1-.8-10.94 7.2 7.2 0 0 1 13.69 1.32A4.85 4.85 0 0 1 18.1 19Z"/>
+                    </svg>mingx1ao@icloud.com
+                </a>
+                <a href="https://github.com/MingX1ao" rel="me">
+                    <img src="/images/github.svg" width="18" height="18" alt="">GitHub
+                </a>
+                <a href="https://orcid.org/0009-0000-0865-7400" rel="me">
+                    <svg viewBox="0 0 32 32" aria-hidden="true" width="18" height="18">
+                        <circle cx="16" cy="16" r="16" fill="#a6ce39"/>
+                        <circle cx="9.5" cy="7.5" r="1.5" fill="white"/>
+                        <path d="M9.5 11v13m5-12h3a5.5 5.5 0 0 1 0 11h-3Z" fill="none" stroke="white" stroke-width="2.2"/>
+                    </svg>ORCID
+                </a>
+            </address>
+        </header>
+
+        <div class="research">
+            <section class="panel" id="publications">
+                <h2>Publications</h2>
+                <article class="paper" id="deep-optics">
+                    <a class="figure" href="/images/research/deep-optics.jpg">
+                        <img src="/images/research/deep-optics.jpg" alt="Figure 1. Deep optics framework for endoscopic depth estimation" width="645" height="375">
+                    </a>
+                    <div>
+                        <h3><a href="https://doi.org/10.1016/j.optlastec.2026.117530">A deep optics framework for single-frame absolute depth estimation in miniature monocular endoscopes</a></h3>
+                        <p class="authors"><strong>Junhao Wang</strong>, Shucong Yin, Pengcheng Cao, Fang Chen, Hongen Liao, Jianyu Hua, Tianqi Huang</p>
+                        <p><cite>Optics &amp; Laser Technology</cite> 210, 117530 (2027)</p>
+                        <div class="resources">
+                            <a href="https://doi.org/10.1016/j.optlastec.2026.117530">Paper</a>
+                            <a href="https://github.com/MingX1ao/Deep_Optics_for_Monocular_Endoscopic_Tasks">Code</a>
+                            <a href="/assets/bib/deep-optics.bib" download>BibTeX</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="paper" id="magnetic-catheter">
+                    <a class="figure" href="/images/research/magnetic-catheter.png">
+                        <img src="/images/research/magnetic-catheter.png" alt="Figure 1. Magnetic actuation and kinematic model of the variable stiffness catheter" width="739" height="592">
+                    </a>
+                    <div>
+                        <h3><a href="https://doi.org/10.1109/TMECH.2026.3752139">Design, Modeling, and Evaluation of Magnetic Multisegment Variable Stiffness Catheter With Programmable Stiffness Distribution</a></h3>
+                        <p class="authors">Shucong Yin, <strong>Junhao Wang</strong>, Bin Huang, Hongen Liao, Fang Chen, Tianqi Huang, Boyu Zhang</p>
+                        <p><cite>IEEE/ASME Transactions on Mechatronics</cite> (2026)</p>
+                        <div class="resources">
+                            <a href="https://doi.org/10.1109/TMECH.2026.3752139">Paper</a>
+                            <a href="/assets/bib/magnetic-catheter.bib" download>BibTeX</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="paper" id="bronchoscopy-robot">
+                    <a class="figure" href="/images/research/bronchoscopy-robot.jpg">
+                        <img src="/images/research/bronchoscopy-robot.jpg" alt="Figure 1. Robotic bronchoscopy system, biopsy procedure and catheter fabrication" width="1340" height="1177">
+                    </a>
+                    <div>
+                        <h3><a href="https://doi.org/10.1002/aisy.70451">Bronchoscopy Robot with Enhanced Flexibility and Stability via Multi-Segment Variable Stiffness Catheter</a></h3>
+                        <p class="authors">Shucong Yin, Bin Huang, Shiyuan Dong, <strong>Junhao Wang</strong>, Liangshen Zhao, Yang Yang, Bingkun Bao, Hongen Liao, Fang Chen, Tianqi Huang, Boyu Zhang</p>
+                        <p><cite>Advanced Intelligent Systems</cite> 8 (9), e70451 (2026)</p>
+                        <div class="resources">
+                            <a href="https://doi.org/10.1002/aisy.70451">Paper</a>
+                            <a href="/assets/bib/bronchoscopy-robot.bib" download>BibTeX</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="panel projects" id="projects">
+                <h2>Research Projects</h2>
+                <article id="navigation">
+                    <h3>Fully autonomous bronchoscopy robot</h3>
+                    <p>The goal is for the robot to navigate the bronchial tree and examine the airways without manual steering.</p>
+                </article>
+                <article id="dexgen-transfer">
+                    <h3>DexGenTransfer</h3>
+                    <p>I developed a way to transfer a pick-and-place policy from a gripper to a dexterous
+                        hand without retraining the policy. On a Franka FR3 with a WUJI Hand 2, the system achieved
+                        a 76% grasp success rate across 25 objects without fine-tuning on real-world data.</p>
+                </article>
+                <article>
+                    <h3>Single-frame depth estimation</h3>
+                    <p>I jointly optimized a phase plate and a neural network to estimate absolute depth from
+                        one RGB frame. The system uses a 1&nbsp;mm camera and runs at 30 frames per second.
+                        In an airway phantom, the plate reduced the root mean square error from 5.70 to 5.00&nbsp;mm.</p>
+                </article>
+            </section>
+        </div>
+
+        <div class="background">
+            <section class="panel news" id="news">
+                <h2>News</h2>
+                <ul>
+                    <li><time datetime="2026-12">Dec 2026</time>
+                        I released the <a href="https://github.com/MingX1ao/Deep_Optics_for_Monocular_Endoscopic_Tasks">DeepOptics code</a> for estimating depth from a single endoscopic image.</li>
+                    <li><time datetime="2026-12">Dec 2026</time>
+                        Our <a href="#magnetic-catheter">magnetic catheter paper</a> appeared in <cite>IEEE/ASME Transactions on Mechatronics</cite>.</li>
+                    <li><time datetime="2026-09">Sep 2026</time>
+                        I started my master's degree at Shanghai Jiao Tong University.</li>
+                </ul>
+            </section>
+
+            <section class="panel" id="education">
+                <h2>Education</h2>
+                <h3 class="institution">
+                    <img src="/images/sjtu.png" width="52" height="52" alt="">
+                    <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>
+                </h3>
+                <p class="dates">Sep 2026 – Present</p>
+                <p>M.S. in Biomedical Engineering</p>
+                <p class="dates">Sep 2022 – Jun 2026</p>
+                <p>B.Eng. in Biomedical Engineering<br>B.Eng. in Computer Science (minor)</p>
+            </section>
+
+            <section class="panel" id="experience">
+                <h2>Experience</h2>
+                <h3 class="institution">
+                    <span class="pair-mark"><img src="/images/pair.webp" alt="PAIR" width="626" height="301"></span>
+                    Shanghai Institute for Physical Artificial Intelligence and Robotics
+                </h3>
+                <p class="dates">Apr 2026 – Aug 2026</p>
+                <p>Robotics Algorithms Intern</p>
+                <p>I worked on bimanual teleoperation and dexterous grasping with
+                    <a href="https://jianshu-hu.github.io/">Jianshu Hu</a> and
+                    <a href="https://banyutong.github.io/sirius_lab_website/people.html">Yutong Ban</a>.</p>
+            </section>
+
+            <section class="panel honors" id="honors">
+                <h2>Honors &amp; Awards</h2>
+                <ul>
+                    <li><time>2026</time>First-Class Graduate Scholarship</li>
+                    <li><time>2025</time>Yao Jia Scholarship</li>
+                    <li><time>2024</time>National Scholarship</li>
+                    <li><time>2023</time>Chen Yazhu Scholarship</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+    <footer class="footer academic-footer">
+        <span>&copy; 2026 Junhao Wang &nbsp; &middot; &nbsp; <a href="/pages/home.html">Blog</a></span>
+        <span>Powered by <a href="https://github.com/zhaoyangkun/Boundless-UI">BoundlessUI</a></span>
+    </footer>
 </body>
 
 </html>

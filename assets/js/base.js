@@ -3,37 +3,6 @@ $(function () {
 
     border_change($(".at-sort-comment-a"), 10);
 
-    //搜索框回车事件
-    $('#search-input').bind('keypress', function (event) {
-        if (event.keyCode === 13) {
-            search_by_key();
-        }
-    });
-
-    //首页搜索栏聚焦事件
-    $("#search-input").focus(function () {
-        $(".search-s").addClass("search-on"); //改变边框和icon的颜色
-        $(".search-icon").addClass("icon-on");
-    });
-
-    //首页搜索栏失去焦点事件
-    $("#search-input").blur(function () {
-        $(".search-s").removeClass("search-on"); //恢复边框和icon的颜色
-        $(".search-icon").removeClass("icon-on");
-    });
-
-    //首页搜索栏聚焦事件
-    $("#search-input-m").focus(function () {
-        $(".search-s").addClass("search-on"); //改变边框和icon的颜色
-        $(".search-icon").addClass("icon-on");
-    });
-
-    //首页搜索栏失去焦点事件
-    $("#search-input-m").blur(function () {
-        $(".search-s").removeClass("search-on"); //恢复边框和icon的颜色
-        $(".search-icon").removeClass("icon-on");
-    });
-
     $(".a-login").hover(
         function () { //鼠标移入显示下拉栏
             $(this).next(".nav-ul-m").stop(true, false).toggle(); {
@@ -64,28 +33,6 @@ $(function () {
         }
     );
 
-    //隐藏/显示移动端侧边栏
-    $("#mobile_cate").click(function (event) {
-        $("#nav-m-list").delay(100).animate({
-            right: '0'
-        }, 500);
-        $(document).one("click", function () { //对document绑定一个影藏Div方法
-            $("#nav-m-list").delay(100).animate({
-                right: '-250px'
-            }, 500);
-        });
-        event.stopPropagation(); //阻止事件向上冒泡
-        $("#nav-m-list").click(function (event) {
-            event.stopPropagation(); //阻止事件向上冒泡
-        });
-    });
-
-    $("#cancel").click(function () {
-        $("#nav-m-list").delay(100).animate({
-            right: '-250px'
-        }, 500);
-    });
-
     //加载进度条
     paceOptions = {
         ajax: false, // disabled
@@ -115,25 +62,6 @@ function logout() {
         }
     });
 
-}
-
-//关键字搜索
-function search_by_key() {
-    var keyword = $("#search-input").val();
-    if (keyword === "" || keyword == null) {
-        swal("请输入关键词！");
-        return;
-    }
-    window.location.href = '/pages/search.html?q=' + encodeURIComponent(keyword);
-}
-
-function m_search() {
-    var keyword = $("#search-input-m").val();
-    if (keyword === "" || keyword == null) {
-        swal("请输入关键词！");
-        return;
-    }
-    window.location.href = '/pages/search.html?q=' + encodeURIComponent(keyword);
 }
 
 $(".nb-a").hover(
