@@ -645,16 +645,15 @@ function main() {
 function generateCoursesJson(configs) {
     const courses = configs.map(config => {
         // 检查是否有对应的封面图
-        const imgName = `${config.courseId}.png`;
-        const imgPath = path.join(ROOT, 'images', imgName);
-        const hasImg = fs.existsSync(imgPath);
+        const imgName = [`${config.courseId}.webp`, `${config.courseId}.png`]
+            .find(name => fs.existsSync(path.join(ROOT, 'images', name)));
 
         return {
             courseId: config.courseId,
             courseName: config.courseName,
             description: config.description,
             url: `/${config.outputDir}/homepage.html`,
-            image: hasImg ? `/images/${imgName}` : '/images/testPic.png', // 默认封面
+            image: imgName ? `/images/${imgName}` : '/images/testPic.png', // 默认封面
             category: config.category
         };
     });

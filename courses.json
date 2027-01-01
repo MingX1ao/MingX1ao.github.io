@@ -12,7 +12,7 @@
         "courseName": "生物学导论复习",
         "description": "生物学导论期末复习笔记",
         "url": "/Category/Learning/BiologyReview/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/BiologyReview.webp",
         "category": "学习笔记"
     },
     {
@@ -28,7 +28,7 @@
         "courseName": "生物医学信号与系统 2",
         "description": "生物医学信号与系统课程第二部分",
         "url": "/Category/Learning/BioSignalSystem2/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/BioSignalSystem2.webp",
         "category": "学习笔记"
     },
     {
@@ -36,7 +36,7 @@
         "courseName": "生物医学传感器",
         "description": "生物医学传感器原理与应用",
         "url": "/Category/Learning/Biosensor/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/Biosensor.webp",
         "category": "学习笔记"
     },
     {
@@ -44,7 +44,7 @@
         "courseName": "解剖与生理 1",
         "description": "解剖与生理学第一部分",
         "url": "/Category/Learning/AnatomyPhysiology1/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/AnatomyPhysiology1.webp",
         "category": "学习笔记"
     },
     {
@@ -52,7 +52,7 @@
         "courseName": "解生1速通",
         "description": "解剖与生理1期末速通复习",
         "url": "/Category/Learning/AnatomyReview1/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/AnatomyReview1.webp",
         "category": "学习笔记"
     },
     {
@@ -60,7 +60,7 @@
         "courseName": "解剖与生理2 速通",
         "description": "解剖与生理2期末速通复习",
         "url": "/Category/Learning/AnatomyReview2/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/AnatomyReview2.webp",
         "category": "学习笔记"
     },
     {
@@ -68,7 +68,7 @@
         "courseName": "自动控制原理",
         "description": "自动控制原理课程笔记",
         "url": "/Category/Learning/AutoControl/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/AutoControl.webp",
         "category": "学习笔记"
     },
     {
@@ -76,7 +76,7 @@
         "courseName": "数据库原理",
         "description": "数据库原理课程笔记",
         "url": "/Category/Learning/Database/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/Database.webp",
         "category": "学习笔记"
     },
     {
@@ -84,7 +84,7 @@
         "courseName": "嵌入式系统",
         "description": "嵌入式系统课程笔记",
         "url": "/Category/Learning/EmbeddedSystem/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/EmbeddedSystem.webp",
         "category": "学习笔记"
     },
     {
@@ -92,7 +92,7 @@
         "courseName": "生物医学图像处理",
         "description": "生物医学图像处理课程笔记",
         "url": "/Category/Learning/ImgProcessing/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/ImgProcessing.webp",
         "category": "学习笔记"
     },
     {
@@ -100,7 +100,7 @@
         "courseName": "医学生物信息学",
         "description": "医学生物信息学课程笔记",
         "url": "/Category/Learning/MedBioinfo/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/MedBioinfo.webp",
         "category": "学习笔记"
     },
     {
@@ -108,7 +108,7 @@
         "courseName": "医学物理导论",
         "description": "医学物理导论课程笔记",
         "url": "/Category/Learning/MedPhysics/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/MedPhysics.webp",
         "category": "学习笔记"
     },
     {
@@ -116,7 +116,7 @@
         "courseName": "医学超声基础",
         "description": "医学超声基础课程笔记",
         "url": "/Category/Learning/MedUltrasound/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/MedUltrasound.webp",
         "category": "学习笔记"
     },
     {
@@ -124,7 +124,7 @@
         "courseName": "微机原理",
         "description": "微机原理课程笔记",
         "url": "/Category/Learning/MicroComputer/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/MicroComputer.webp",
         "category": "学习笔记"
     },
     {
@@ -132,7 +132,7 @@
         "courseName": "现代操作系统速通",
         "description": "现代操作系统期末速通复习",
         "url": "/Category/Learning/OSReview/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/OSReview.webp",
         "category": "学习笔记"
     },
     {
@@ -140,7 +140,7 @@
         "courseName": "计算机体系结构速通",
         "description": "计算机体系结构期末速通复习",
         "url": "/Category/Learning/CompArchReview/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/CompArchReview.webp",
         "category": "学习笔记"
     },
     {
@@ -148,7 +148,7 @@
         "courseName": "内窥镜三维重建文献精读",
         "description": "双目/多目内窥镜3D重建方法综述，涵盖立体匹配、液晶透镜等7篇论文",
         "url": "/Category/ArticleReading/EndoscopeRecon/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/EndoscopeRecon.webp",
         "category": "文章阅读"
     },
     {
@@ -156,7 +156,7 @@
         "courseName": "气道分割方法文献精读",
         "description": "从U-Net到nnU-Net，气道分割方法的演进，涵盖8篇论文精读",
         "url": "/Category/ArticleReading/AirwaySeg/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/AirwaySeg.webp",
         "category": "文章阅读"
     },
     {
@@ -164,7 +164,7 @@
         "courseName": "Depth From Focus 文献精读",
         "description": "Depth From Focus方法及3D重建质量评估，涵盖3篇论文精读",
         "url": "/Category/ArticleReading/DepthFromFocus/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/DepthFromFocus.webp",
         "category": "文章阅读"
     },
     {
@@ -172,7 +172,7 @@
         "courseName": "MX的冒险谭 第一卷：历程·走马看花",
         "description": "日记类型的小说，记录MX从18岁到20岁的大学经历",
         "url": "/Category/Novels/MXAdventure/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/MXAdventure.webp",
         "category": "小说创作"
     },
     {
@@ -180,7 +180,7 @@
         "courseName": "最佳方案",
         "description": "科幻小说，讲述俄尚·古利特在末世中醒来后的冒险故事",
         "url": "/Category/Novels/BestPlan/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/BestPlan.webp",
         "category": "小说创作"
     },
     {
@@ -188,7 +188,7 @@
         "courseName": "湮灭",
         "description": "科幻短篇，两位宇航员在植物统治的星球上的接触任务",
         "url": "/Category/Novels/Annihilation/homepage.html",
-        "image": "/images/testPic.png",
+        "image": "/images/Annihilation.webp",
         "category": "小说创作"
     }
 ]

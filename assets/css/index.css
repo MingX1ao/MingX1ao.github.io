@@ -209,12 +209,8 @@
 }
 
 .article-img-box img:hover {
-    /*鼠标移入图片放大*/
-    transform: scale(1.1);
-    -webkit-transform: scale(1.1); /*Safari 和 Chrome*/
-    -moz-transform: scale(1.1); /*Firefox*/
-    -ms-transform: scale(1.1); /*IE9*/
-    -o-transform: scale(1.1); /*Opera*/
+    /* 保留封面标题的边距 */
+    transform: scale(1.04);
 }
 
 .article-detail-box {
