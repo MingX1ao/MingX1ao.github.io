@@ -93,7 +93,7 @@
 	<script type="text/javascript">
 		document.addEventListener('includesReady', function () {
 			// 加载课程列表
-			fetch('/courses.json')
+			fetch('/courses.json', { cache: 'no-cache' })
 				.then(response => response.json())
 				.then(courses => {
 					const container = document.getElementById('course-list');
