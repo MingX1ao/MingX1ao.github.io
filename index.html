@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Junhao Wang | Shanghai Jiao Tong University</title>
+    <title>Junhao Wang</title>
     <meta name="author" content="Junhao Wang">
     <meta name="description" content="Junhao Wang is an M.S. student at Shanghai Jiao Tong University studying medical robotics, surgical navigation, and general-purpose embodied AI.">
     <link rel="canonical" href="https://mingx1ao.github.io/">
@@ -57,6 +57,21 @@
         <div class="research">
             <section class="panel" id="publications">
                 <h2>Publications</h2>
+                <article class="paper" id="dexgen-transfer">
+                    <a class="figure" href="/images/research/dexgen-transfer.jpg">
+                        <img src="/images/research/dexgen-transfer.jpg" alt="Figure 1. DexGenTransfer generates a grasp from a partial object point cloud and transfers it to five robotic hands" width="2855" height="2022">
+                    </a>
+                    <div>
+                        <h3><a href="https://arxiv.org/abs/2612.49752">DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation</a></h3>
+                        <p class="authors"><strong>Junhao Wang</strong>, Jianshu Hu, Shuguang Li, Xiao Li, Yutong Ban</p>
+                        <p><cite>arXiv preprint</cite> 2612.49752 (2026)</p>
+                        <div class="resources">
+                            <a href="https://arxiv.org/abs/2612.49752">Paper</a>
+                            <a href="https://github.com/MingX1ao/DexGenTransfer">Code</a>
+                            <a href="/assets/bib/dexgen-transfer.bib" download>BibTeX</a>
+                        </div>
+                    </div>
+                </article>
                 <article class="paper" id="deep-optics">
                     <a class="figure" href="/images/research/deep-optics.jpg">
                         <img src="/images/research/deep-optics.jpg" alt="Figure 1. Deep optics framework for endoscopic depth estimation" width="645" height="375">
@@ -101,32 +116,15 @@
                     </div>
                 </article>
             </section>
-
-            <section class="panel projects" id="projects">
-                <h2>Research Projects</h2>
-                <article id="navigation">
-                    <h3>Fully autonomous bronchoscopy robot</h3>
-                    <p>The goal is for the robot to navigate the bronchial tree and examine the airways without manual steering.</p>
-                </article>
-                <article id="dexgen-transfer">
-                    <h3>DexGenTransfer</h3>
-                    <p>I developed a way to transfer a pick-and-place policy from a gripper to a dexterous
-                        hand without retraining the policy. On a Franka FR3 with a WUJI Hand 2, the system achieved
-                        a 76% grasp success rate across 25 objects without fine-tuning on real-world data.</p>
-                </article>
-                <article>
-                    <h3>Single-frame depth estimation</h3>
-                    <p>I jointly optimized a phase plate and a neural network to estimate absolute depth from
-                        one RGB frame. The system uses a 1&nbsp;mm camera and runs at 30 frames per second.
-                        In an airway phantom, the plate reduced the root mean square error from 5.70 to 5.00&nbsp;mm.</p>
-                </article>
-            </section>
         </div>
 
         <div class="background">
             <section class="panel news" id="news">
                 <h2>News</h2>
                 <ul>
+                    <li><time datetime="2027-01">Jan 2027</time>
+                        We released the <a href="https://arxiv.org/abs/2612.49752">DexGenTransfer preprint</a> on arXiv
+                        and the <a href="https://github.com/MingX1ao/DexGenTransfer">code on GitHub</a>.</li>
                     <li><time datetime="2026-12">Dec 2026</time>
                         I released the <a href="https://github.com/MingX1ao/Deep_Optics_for_Monocular_Endoscopic_Tasks">DeepOptics code</a> for estimating depth from a single endoscopic image.</li>
                     <li><time datetime="2026-12">Dec 2026</time>
@@ -160,17 +158,17 @@
                     <a href="https://jianshu-hu.github.io/">Jianshu Hu</a> and
                     <a href="https://banyutong.github.io/sirius_lab_website/people.html">Yutong Ban</a>.</p>
             </section>
-
-            <section class="panel honors" id="honors">
-                <h2>Honors &amp; Awards</h2>
-                <ul>
-                    <li><time>2026</time>First-Class Graduate Scholarship</li>
-                    <li><time>2025</time>Yao Jia Scholarship</li>
-                    <li><time>2024</time>National Scholarship</li>
-                    <li><time>2023</time>Chen Yazhu Scholarship</li>
-                </ul>
-            </section>
         </div>
+
+        <section class="panel honors" id="honors">
+            <h2>Honors &amp; Awards</h2>
+            <ul>
+                <li><time>2026</time>First-Class Graduate Scholarship</li>
+                <li><time>2025</time>Yao Jia Scholarship</li>
+                <li><time>2024</time>National Scholarship</li>
+                <li><time>2023</time>Chen Yazhu Scholarship</li>
+            </ul>
+        </section>
     </main>
     <footer class="footer academic-footer">
         <span>&copy; 2026 Junhao Wang &nbsp; &middot; &nbsp; <a href="/pages/home.html">Blog</a></span>

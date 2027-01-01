@@ -183,7 +183,6 @@
     margin: auto 12px;
 }
 
-.projects p,
 #experience p + p:last-child {
     margin-top: 6px;
 }
@@ -265,8 +264,20 @@
     gap: 16px;
 }
 
-.honors li + li {
-    margin-top: 8px;
+.honors ul {
+    display: grid;
+    gap: 8px 16px;
+}
+
+@media (min-width: 1001px) {
+    .background {
+        grid-column: 2;
+        grid-row: 2 / span 2;
+    }
+
+    .honors ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .honors time {
